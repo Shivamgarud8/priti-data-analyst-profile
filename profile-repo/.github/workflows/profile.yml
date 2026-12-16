@@ -1,0 +1,32 @@
+name: Profile cards
+
+on:
+  push:
+    paths: ["profile/config.json", "profile/build.py", "profile/avatar.json", ".github/workflows/profile.yml"]
+  schedule:
+    - cron: "17 2 * * *"   # every day, 07:47 in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: profile-cards
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the cards with real numbers
+        run: python3 profile/build.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save the new cards
+        run: |
+          git add README.md profile/cards
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile cards"
+          git pull --rebase
+          git push

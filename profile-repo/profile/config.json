@@ -1,0 +1,40 @@
+{
+  "username": "YOUR-USERNAME",
+  "name": ["PRITI", "DURGULE"],
+  "full_name": "Priti Durgule",
+  "role": "Data Analyst",
+  "tagline": "I turn raw data into answers people can use.",
+  "about": {
+    "role": "Data Analyst",
+    "focus": "Data analytics and data science",
+    "latest_work": "CloudWeather, a live weather and air quality dashboard",
+    "daily_tools": "SQL, Python, Excel and Power BI"
+  },
+  "stack": [
+    {"name": "SQL", "icon": "database"},
+    {"name": "Python", "icon": "python"},
+    {"name": "Excel", "icon": "microsoftexcel"},
+    {"name": "Power BI", "icon": "powerbi"},
+    {"name": "Tableau", "icon": "tableau"},
+    {"name": "PostgreSQL", "icon": "postgresql"},
+    {"name": "Pandas", "icon": "pandas"},
+    {"name": "NumPy", "icon": "numpy"},
+    {"name": "scikit-learn", "icon": "scikitlearn"},
+    {"name": "Jupyter", "icon": "jupyter"},
+    {"name": "Statistics", "icon": "chart"},
+    {"name": "Git", "icon": "git"}
+  ],
+  "projects": [
+    {
+      "name": "CloudWeather dashboard",
+      "description": "Search any city and see its weather, air quality and water conditions, with 24-hour charts and an outdoor score.",
+      "tools": ["Python", "PostgreSQL", "Docker"],
+      "url": "https://github.com/Shivamgarud8/CloudWeather-CI-CD-Pipeline/tree/dashboard-analytics"
+    }
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/priti-garud-53a940245/",
+    "email": ""
+  },
+  "hide_languages": []
+}
